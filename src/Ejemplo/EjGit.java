@@ -2,7 +2,7 @@ package Ejemplo;
 
 /**
  * Descripcion de la clase
- * @author Pangolintxi
+ * @author PangolintxiEnarius
  */
 
 public class EjGit {
